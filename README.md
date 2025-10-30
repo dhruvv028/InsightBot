@@ -1,5 +1,5 @@
 # 🧠 InsightBot: News Research Tool  
-*(Add project screenshot or demo GIF here)*  
+![Homepage](./homepage.png)
 
 **InsightBot** is an **AI-powered news research assistant** that extracts, summarizes, and answers questions from live or static news articles.  
 It leverages a **Retrieval-Augmented Generation (RAG)** pipeline built with **LangChain**, **FAISS**, **HuggingFace embeddings**, and **Google Gemini 2.5 Flash**, all through an intuitive **Streamlit** interface.
@@ -27,7 +27,6 @@ It leverages a **Retrieval-Augmented Generation (RAG)** pipeline built with **La
 | 🧩 **Vector Store** | FAISS (Facebook AI Similarity Search) |
 | 🔡 **Embeddings** | HuggingFace `MiniLM-L6-v2` |
 | 🤖 **LLM** | Google Gemini 2.5 Flash |
-| 💾 **Persistence** | Local FAISS pickle index |
 
 
 ---
