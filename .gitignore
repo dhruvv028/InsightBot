@@ -1,0 +1,12 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pkl
+
+# Streamlit cache
+.streamlit/
+
+# OS junk
+.DS_Store
+Thumbs.db

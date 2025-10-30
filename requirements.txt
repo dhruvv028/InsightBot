@@ -1,0 +1,12 @@
+langchain==0.1.14
+langchain-community==0.0.33
+langchain-core==0.1.44
+langchain-google-genai==0.0.11
+
+python-dotenv==1.0.1
+streamlit==1.36.0
+unstructured==0.10.25
+faiss-cpu>=1.8.0,<1.12.0
+libmagic==1.0
+python-magic==0.4.27
+python-magic-bin==0.4.14
